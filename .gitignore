@@ -1,0 +1,19 @@
+# Object files
+*.o
+
+# Executables
+lsb_steg
+main
+check
+encode_test
+
+# Bitmap images
+*.bmp
+
+# Test and recovered text files
+secret.txt
+decoded.txt
+recovered.txt
+
+# Archives
+*.zip
